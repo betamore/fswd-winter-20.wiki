@@ -1,1 +1,1 @@
-* [[file:Class-Outline.org][List of classes]]
+- [[file:Class-Outline.org][List of classes]]
