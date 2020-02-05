@@ -1,7 +1,0 @@
-- Install =brew=
-- Install =code=
-- Install =nvm=
-- Setup shell
-- Clone project
-- Run nvm and npm
-- Intro to tests, fizzbuzz, and Fibonacci 
