@@ -1,2 +1,0 @@
-- [[file:Project-Setup.md][Project Setup]]
-- [[file:Class-Outline.org][List of classes]]

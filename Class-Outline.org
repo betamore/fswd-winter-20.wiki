@@ -1,4 +1,0 @@
-- [[file:Classes-01.org][Class 1: Tools and Tests]]
-- Class 2: Node Web Server
-- Class 3: Express
-- Class 4: Databases
