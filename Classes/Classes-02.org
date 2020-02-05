@@ -1,0 +1,7 @@
+- Open terminal
+- =cd Code=
+- =git clone https://github.com/betamore/fswd-lab-2=
+- =cd fswd=
+- =nvm use=
+- =npm install=
+- =npm test=
