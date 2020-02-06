@@ -10,8 +10,37 @@
     SELECT * from tasks;
     INSERT INTO tasks (name, description) VALUES ("this is a name", "this is a description");
     INSERT INTO tasks (name, description) VALUES ("this is another name", "this is the other description");
-    
+
     UPDATE tasks SET name = "This is the new name";
     DELETE FROM tasks where id = 2;
   #+END_SRC
 
+- Incorporating SQLite into node
+  #+BEGIN_SRC shell :eval never
+    npm install --save node-sqlite
+  #+END_SRC
+
+  #+BEGIN_SRC pug :eval never
+    form(action="/tasks", method="POST")
+        input(type="text", name="task_name")
+        input(type="text", name="task_description")
+        button(type="submit") Submit!
+  #+END_SRC
+
+  #+BEGIN_SRC javascript :eval never
+    // in server.js
+    const sqlite = require('sqlite');
+    const dbPromise = sqlite.open('./database.db', { Promise });
+
+    // ...
+
+    app.post('/task', (request, response) => {
+        const name = request.body.task_name;
+        const description = request.body.task_description;
+        dbPromise.then((db) => {
+            db.run(`INSERT INTO tasks (name, description) VALUES ("${name}", "${description}");`);
+        });
+
+        response.render('index', { name, description });
+    });
+  #+END_SRC
