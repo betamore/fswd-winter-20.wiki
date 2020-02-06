@@ -1,14 +1,12 @@
 - [[https://blog.bitsrc.io/hoisting-in-modern-javascript-let-const-and-var-b290405adfda][Hoisting]]
 
-#+BEGIN_SRC sqlite :eval never
-.headers on
-.eqp full
-CREATE TABLE tasks(id INTEGER PRIMARY KEY AUTOINCREMENT, name VARCHAR(255), description TEXT);
-SELECT * from tasks;
-INSERT INTO tasks (name, description) VALUES ("this is a name", "this is a description");
-INSERT INTO tasks (name, description) VALUES ("this is another name", "this is the other description");
+#+BEGIN_SRC sql :eval never
+  CREATE TABLE tasks(id INTEGER PRIMARY KEY AUTOINCREMENT, name VARCHAR(255), description TEXT);
+  SELECT * from tasks;
+  INSERT INTO tasks (name, description) VALUES ("this is a name", "this is a description");
+  INSERT INTO tasks (name, description) VALUES ("this is another name", "this is the other description");
 
-UPDATE tasks SET name = "This is the new name";
-DELETE FROM tasks where id = 2;
+  UPDATE tasks SET name = "This is the new name";
+  DELETE FROM tasks where id = 2;
 #+END_SRC
 
