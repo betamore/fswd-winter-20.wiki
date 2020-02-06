@@ -1,5 +1,10 @@
 - [[https://blog.bitsrc.io/hoisting-in-modern-javascript-let-const-and-var-b290405adfda][Hoisting]]
 
+- SQL with SQLite
+#+BEGIN_SRC shell :eval never
+  sqlite3 database.db
+#+END_SRC
+
 #+BEGIN_SRC sql :eval never
   CREATE TABLE tasks(id INTEGER PRIMARY KEY AUTOINCREMENT, name VARCHAR(255), description TEXT);
   SELECT * from tasks;
